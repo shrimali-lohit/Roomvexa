@@ -1,0 +1,1 @@
+export { default } from "@/app/roomvexa/owner/settings/legal/[slug]/page";
